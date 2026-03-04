@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="sq">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Portal Staf - SHFMU Iliria</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="portal.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Portal Staf</h1>
+        <p>Shikoni mesazhet dhe menaxhoni llogaritë</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Ballina</a>
+        <a href="staff.html">Portal Staf</a>
+        <a href="contact.html">Kontakt</a>
+    </nav>
+
+    <section>
+        <h2>Mesazhet e Prindërve</h2>
+        <ul id="messagesList">
+            <!-- Populated by JS -->
+        </ul>
+    </section>
+
+    <section>
+        <h2>Menaxhimi i Llogarive</h2>
+        <input type="text" id="newStaffUsername" placeholder="Username i Ri">
+        <input type="password" id="newStaffPassword" placeholder="Fjalëkalimi">
+        <button onclick="createStaff()">Shto Staf</button>
+    </section>
+
+</body>
+
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="sq">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Hyrje - SHFMU Iliria</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>SHFMU “Iliria”</h1>
+        <p>Hyrje në platformë</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Ballina</a>
+        <a href="login.html">Hyrje</a>
+        <a href="contact.html">Kontakt</a>
+    </nav>
+
+    <section>
+        <h2>Zgjidhni Llogarinë</h2>
+
+        <div class="login-buttons">
+            <button onclick="showParentLogin()">Prindër</button>
+            <button onclick="showStaffLogin()">Staf</button>
+        </div>
+
+        <div id="parentLogin" style="display:none;">
+            <h3>Hyrje Prindër</h3>
+            <form id="parentForm">
+                <input type="text" placeholder="Emri Juaj" required>
+                <input type="text" placeholder="Emri i Fëmijës / Fëmijëve" required>
+                <input type="password" placeholder="Fjalëkalimi" required>
+                <button type="submit">Hyrje</button>
+            </form>
+        </div>
+
+        <div id="staffLogin" style="display:none;">
+            <h3>Hyrje Staf</h3>
+            <form id="staffForm">
+                <input type="text" placeholder="Username" required>
+                <input type="password" placeholder="Fjalëkalimi" required>
+                <button type="submit">Hyrje</button>
+            </form>
+        </div>
+    </section>
+
+</body>
+
+</html>

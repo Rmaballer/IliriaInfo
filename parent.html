@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="sq">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Portal Prindër - SHFMU Iliria</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="portal.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Portal Prindër</h1>
+        <p>Menaxho fëmijët dhe llogarinë tuaj</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Ballina</a>
+        <a href="parent.html">Portal</a>
+        <a href="contact.html">Kontakt</a>
+    </nav>
+
+    <section>
+        <h2>Fëmijët Tuaj</h2>
+        <ul id="childrenList">
+            <!-- Populated by JS from backend -->
+        </ul>
+        <input type="text" id="newChild" placeholder="Shto Fëmijë të Ri">
+        <button onclick="addChild()">Shto</button>
+        <button onclick="removeChild()">Hiq të Zgjedhurin</button>
+    </section>
+
+    <section>
+        <h2>Ndrysho Fjalëkalimin</h2>
+        <input type="password" id="oldPassword" placeholder="Fjalëkalimi i Vjetër">
+        <input type="password" id="newPassword" placeholder="Fjalëkalimi i Ri">
+        <button onclick="updatePassword()">Ndrysho Fjalëkalimin</button>
+    </section>
+
+    <section>
+        <h2>Dërgo Mesazh / Ankesa</h2>
+        <textarea id="parentMessage" placeholder="Shkruani mesazhin tuaj..."></textarea>
+        <button onclick="sendMessage()">Dërgo</button>
+    </section>
+
+</body>
+
+</html>
